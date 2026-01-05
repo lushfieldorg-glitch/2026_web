@@ -1,0 +1,51 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Lush Field Exhibition Two-person show by Xiaofeng Guo & Tia Xia Curated by Hu Di",
+      "date": "Dec 12, 2025 - April 14, 2026",
+      "location": "Lush field",
+      "description": "An exploration of how machines perceive and respond to human emotion through interactive installations.",
+      "detaildescription": "Xiaofeng Guo creates sensory experiences that feel both intimate and distant through digital abstraction, virtual textures, and familiar visual languages—quietly revealing how digital environments rewrite our sense of “the real.”\n\nTia Xia presents her paintings and reconstructs her living space inside the gallery, inviting viewers into an immersive domestic environment shaped by bodies, materials, and everyday rhythms.\n\nTheir practices approach the intersections of digital and lived experience, virtual and material worlds, modernity and intimacy, the personal and the social, each from a different angle.\n\nPlaced together, the works raise a simple yet persistent question:\n\nHow do we decide what is real? How will life be sensed and felt?",
+      "image": "url(img/xiao01.jpg)",
+      "gallery": [  
+        "img/opening01.png",
+        "img/xiao01.jpg",
+        "img/xiao02.jpg",
+        "img/tia01.png",
+        "img/tia02_mimi.png"
+      ],  
+      "status": "ongoing"
+    },
+    {
+      "id": 2,
+      "title": "Between Minds: Dialogue Across Species",
+      "date": "2024.05.01 - 05.31",
+      "location": "Lush field Online Gallery",
+      "description": "A cross-sensory experience examining communication beyond human language and technological interfaces.",
+      "detaildescription": "长描述...（只在详情页显示）",
+      "image": "url(img/1001.jpg)",
+      "status": "UpComing"
+    },
+    {
+      "id": 3,
+      "title": "Artist workshop",
+      "date": "Upcoming",
+      "location": "Lush field",
+      "description": "Collaborative practice with international artists exploring how technology can foster connection and care.",
+      "detaildescription": "长描述...（只在详情页显示）",
+      "image": "url(img/space02.png)",
+      "status": "ongoing"
+    },
+    {
+      "id": 4,
+      "title": "Artist workshop",
+      "date": "Upcoming",
+      "location": "Lush field",
+      "description": "Collaborative practice with international artists exploring how technology can foster connection and care.",
+      "detaildescription": "长描述...（只在详情页显示）",
+      "image": "url(img/space02.png)",
+      "status": "ongoing"
+    }
+  ]
+}

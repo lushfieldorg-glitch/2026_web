@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUSH FIELD - Art in the Age of Feeling Machines</title>
+  <link rel="stylesheet" href="main_style.css">
+</head>
+<body>
+  <!-- ========================================================================
+       STICKY HEADER
+       ======================================================================== -->
+  <header id="header" class="header">
+    <!-- Header Overlay -->
+    <div class="header__overlay"></div>
+
+    <!-- Navigation -->
+    <div class="header__nav">
+      <a href="index.html" class="header__logo">LUSH FIELD</a>
+      <nav class="header__menu">
+        <a href="index.html" class="header__link">Home</a>
+        <a href="about.html" class="header__link">About</a>
+        <a href="#contact" class="header__link">Contact</a>
+      </nav>
+    </div>
+
+    <!-- Header Content (Large State) -->
+    <div class="header__content">
+      <div class="header__subtitle">Experimental Art & Technology</div>
+      <h1 class="header__title">
+        Art in the Age of<br>
+        <span class="header__title-accent">Feeling Machines</span>
+      </h1>
+      <p class="header__description">
+        We are an experimental art and technology organization based in Los Angeles. 
+      </p>
+      <p class="header__description">
+        We explore how technological systems inhabit perception, emotion, and the spaces between people. 
+      </p>
+      <p class="header__description">
+         Rooted in transnational, cross-sensory, and post-disciplinary perspectives, we create a space for dialogue, experimentation, and the reimagination of collective futures.
+      </p>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="header__scroll-indicator">
+      <div class="header__scroll-text">Scroll to explore</div>
+      <div class="header__scroll-arrow">↓</div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN CONTENT
+       ======================================================================== -->
+  <main class="main-content">
+    <!-- EVENTS SECTION -->
+    <section id="events" class="section section--white">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Current Programs</span>
+          <h2 class="section__title">Exhibitions & Workshops</h2>
+          <!-- <p class="section__description">
+            From interactive installations to collaborative research projects, we present diverse artistic expressions exploring the intersection of technology, emotion, and human connection.
+          </p> -->
+        </div>
+
+        <div class="events-grid">
+          <!-- Events will be loaded dynamically from events.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section section--gradient">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left Content -->
+          <div class="about__content">
+            <span class="section__label">About Us</span>
+            <h2 class="section__title">
+              A Space for <span class="text-accent">Dialogue & Experimentation</span>
+            </h2>
+            <p class="about__text">
+              Founded in 2019, Lush Field is a non-profit art and technology organization dedicated to exploring how technological systems shape human experience. We believe in the power of art to question, imagine, and reimagine our collective future.
+            </p>
+            <p class="about__text">
+              Through exhibitions, artist residencies, workshops, and research initiatives, we create an open, transnational platform for artists and technologists to collaborate, experiment, and imagine new possibilities for connection and care.
+            </p>
+          </div>
+
+          <!-- Right Stats -->
+          <div class="about__stats">
+            <div class="stat-card stat-card--1">
+              <div class="stat-card__number">30+</div>
+              <div class="stat-card__label">Annual Programs</div>
+            </div>
+
+            <div class="stat-card stat-card--2">
+              <div class="stat-card__number">200+</div>
+              <div class="stat-card__label">Collaborating Artists</div>
+            </div>
+
+            <div class="stat-card stat-card--full">
+              <div class="stat-card__title">Open Hours</div>
+              <div class="stat-card__hours">
+                Wednesday – Sunday 12:00pm – 6:00pm<br>
+                Monday & Tuesday Closed | Holidays Open
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section section--white">
+      <div class="contact-container">
+        <!-- <span class="section__label">Get in Touch</span> -->
+        <h2 class="section__title">Contact</h2>
+
+        <div class="contact__info">
+          <div class="contact__item">
+            <div class="contact__label">Address</div>
+            <div class="contact__value">451 normandie pl #3,Los Angeles, California 90004</div>
+          </div>
+
+          <div class="contact__item">
+            <div class="contact__label">Email</div>
+            <div class="contact__value"><a href="mailto:lushfield.org@gmail.com">lushfield.org@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__copyright">© 2026 Lush Field. All rights reserved.</div>
+      <div class="footer__links">
+      </div>
+    </footer>
+  </main>
+
+  <!-- JavaScript -->
+  <script src="data-loader.js"></script>
+  <script src="main_script.js"></script>
+</body>
+</html>

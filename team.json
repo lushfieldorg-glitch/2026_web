@@ -1,0 +1,32 @@
+{
+  "team": [
+    {
+      "id": 1,
+      "name": "Hu Di",
+      "role": "Artist  & Technologist \nRunning Lush Field",
+      "bio": "Sophia is a curator and researcher specializing in the intersection of technology and emotional experience. She holds a degree in Media Studies from UC Berkeley and has previously worked with major contemporary art institutions.",
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Samantha Cheng",
+      "role": "Artist \nRunning Lush Field",
+      "bio": "Marcus brings 15 years of experience in experimental design and interactive art. His work explores the liminal spaces between human perception and machine intelligence.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Zoe Ze Zhou",
+      "role": "Artist interested in human and biotic being\nRunning Lush Field",
+      "bio": "Elena coordinates all artist residencies and public programs. She is passionate about creating inclusive spaces for cross-cultural dialogue and artistic experimentation.",
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Cameron Masters",
+      "role": "Artist\nConsulting and curating Lush Field",
+      "bio": "David leads our technical initiatives and collaborates with artists to realize their technological visions. He believes technology should amplify human creativity rather than replace it.",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
+    }
+  ]
+}
